@@ -1,0 +1,6 @@
+{
+  "name": "TerraPulse AI Smart Irrigation",
+  "description": "IoT-based AI Smart Irrigation System with real ESP32 hardware sensor integration, deterministic pump safety controller, weather forecast fusion, and Google Gemini agronomic recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
